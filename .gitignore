@@ -1,0 +1,36 @@
+# 编译中间产物与临时文件
+*.o
+*.obj
+*.a
+*.lib
+*.elf
+*.hex
+*.bin
+*.eep
+*.map
+*.tmp
+*.bak
+*.swp
+*~
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# IDE 个人配置（可选保留工程级配置）
+.vscode/
+.idea/
+*.suo
+*.user
+
+# 日志与构建目录
+*.log
+build/
+dist/
